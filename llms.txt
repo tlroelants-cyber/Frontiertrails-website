@@ -1,6 +1,6 @@
 # Frontier Trails
 
-> Rental of a fully kitted retro 4x4 overlander with a rooftop tent, from Barcelona, Spain, for self-drive soft-road trips into Spain's backcountry: mountains, desert, outback, volcanoes, gorges and wild coast. Founded by Tom. A work in progress: the first trips are planned for spring 2027, and there is a waitlist for early access.
+> Rental of a fully kitted retro 4x4 overlander with a rooftop tent, from Barcelona, Spain, for self-drive soft-road trips into Spain's backcountry: mountains, desert, outback, volcanoes, gorges and wild coast. Founded by Tom. A work in progress: the first trips are planned for early summer 2027, and there is a waitlist for early access.
 
 ## What you get
 - A retro 4x4 overlander with a rooftop tent that goes up in two minutes. Two people sleep in the rooftop tent; the car seats five; extra tents on request.
@@ -11,7 +11,13 @@
 - Licence: a standard driving licence. Drivers from outside the EU may need an International Driving Permit.
 - Support: available on WhatsApp, with 24/7 roadside assistance.
 
-## The six landscapes (all within reach of Barcelona)
+## The four landscapes (all within reach of Barcelona)
+- [The High Mountains](https://www.frontiertrails.es/the-frontier/high-mountains/): glacial lakes, 3,000 m peaks and canyon trails in the Pyrenees, Picos de Europa and Sierra Nevada.
+- [The Green North](https://www.frontiertrails.es/the-frontier/green-north/): beech forests, sea cliffs and wild beaches, from Navarra's Irati forest to Asturias and Galicia's Costa da Morte.
+- [The Dry Interior](https://www.frontiertrails.es/the-frontier/dry-interior/): badlands, desert canyons and empty roads: Bardenas Reales, Monegros, Teruel, Cuenca, Gorafe, Tabernas and Cabo de Gata.
+- [The Mediterranean](https://www.frontiertrails.es/the-frontier/mediterranean/): from the Costa Brava to Andalusia: volcanoes, cliff villages, river gorges and hidden coves.
+
+## Six places to start
 - [The Pyrenees](https://www.frontiertrails.es/the-frontier/pyrenees/): the high mountains. Hiking, via ferrata, climbing, mountain biking.
 - [Bardenas Reales](https://www.frontiertrails.es/the-frontier/bardenas-reales/): the desert, in Navarra. Stargazing, gravel tracks, photography.
 - [Los Monegros](https://www.frontiertrails.es/the-frontier/monegros/): the outback, in Aragón. Gravel tracks, stargazing.
@@ -21,7 +27,7 @@
 
 ## Pages
 - [Home](https://www.frontiertrails.es/): what Frontier Trails is, and the waitlist.
-- [The Frontier](https://www.frontiertrails.es/the-frontier/): the six landscapes on a map of Spain.
+- [The Frontier](https://www.frontiertrails.es/the-frontier/): the four landscapes on a map of Spain.
 - [About](https://www.frontiertrails.es/about/): the founder, the idea and the vision.
 - [FAQ](https://www.frontiertrails.es/faq/): price, licence, pickup, sleeping, support.
 - [Journal](https://www.frontiertrails.es/journal/): the founder's film stories from the road.

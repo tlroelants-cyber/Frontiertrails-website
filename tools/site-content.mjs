@@ -13,7 +13,7 @@ export const SITE = {
   email: 'hello@frontiertrails.es',
   instagram: 'https://www.instagram.com/frontiertrails_/',
   formspree: 'https://formspree.io/f/mqeyjwdv',
-  launch: 'spring 2027',
+  launch: 'early summer 2027',
 };
 
 /* ── The six landscapes ──
@@ -291,7 +291,7 @@ export const FAQ = {
       ['What licence do I need?', 'A standard driving licence. From outside the EU, you might need an International Driving Permit for local compliance.'],
       ['Where do I pick up the car?', 'In the Barcelona area. Airport pick-up is available on request.'],
       ['What is overlanding?', "Travelling by 4x4 with everything you need on board, camping along the way. It's your travel, your activities and your hotel in one. Compared with a campervan, a 4x4 with a rooftop tent takes you further down the gravel and forest tracks."],
-      ['When is the best time to go?', 'All year! Spain has a diverse climate, and its seasons open up different adventures.', ['/the-frontier/', 'See the six landscapes']],
+      ['When is the best time to go?', 'All year! Spain has a diverse climate, and its seasons open up different adventures.', ['/the-frontier/', 'See the landscapes']],
     ]],
     ['Stage 2 · Out there', [
       ['Do I need off-road experience?', "No. It's soft-road: gravel, forest tracks and quiet mountain roads that any careful driver can handle."],
@@ -390,9 +390,8 @@ export const COMMUNITY = {
   ],
   // The WhatsApp invite link. null until the group exists: the button then
   // goes nowhere, and the build prints a [CHECK].
-  whatsapp: null,
+  whatsapp: 'https://chat.whatsapp.com/EJBHwo6g06N7pSXHVxBoiL',
   cta: 'Join the WhatsApp group',
-  ctaNote: 'Free',
 };
 
 /* ── Dream trip ── */

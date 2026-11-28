@@ -121,7 +121,7 @@ function footer() {
         <p class="footer-blurb">4x4 camper rental in Barcelona, Spain. A fully equipped retro 4x4 with a rooftop tent and a route into Spain’s backcountry. Soft-road adventures. You just drive.</p>
         <p class="footer-loc">Barcelona · Catalonia · Spain</p>
       </div>
-      <nav class="footer-nav" aria-label="The six landscapes">
+      <nav class="footer-nav" aria-label="The Frontier">
         <span class="footer-nav-title">The Frontier</span>
 ${lands}
       </nav>
@@ -1067,7 +1067,6 @@ function communityPage() {
         <p class="com-invite">${esc(C.invite)}</p>
         <div class="com-actions">
           <a class="btn" href="${href}"${C.whatsapp ? ' target="_blank" rel="noopener"' : ''}>${esc(C.cta)}</a>
-          <span class="com-note">${esc(C.ctaNote)}</span>
         </div>
       </div>
       <div class="com-collage">${prints}
