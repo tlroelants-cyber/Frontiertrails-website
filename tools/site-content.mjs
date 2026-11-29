@@ -397,11 +397,18 @@ export const COMMUNITY = {
 /* ── Dream trip ── */
 export const DREAM = {
   title: 'Plan Your Dream Trip in Spain | Frontier Trails',
-  description: "Tell us what you're after and we'll come back with a personal trip idea for Spain, put together by hand.",
+  description: "Tell us what you're after, and we'll build your dream trip in Spain, by hand.",
   h1: 'Your dream trip',
-  lede: "Tell us what you're after, and we'll come back with a trip idea, put together by hand.",
-  activities: ['Hiking', 'Via ferrata', 'Climbing', 'Canyoning', 'Kayaking', 'Surfing', 'Mountain biking', 'Stargazing', 'Good food'],
-  after: 'Tom reads every request and gets back to you personally.',
+  lede: "Tell us what you're after, and we'll build your dream trip, by hand.",
+  // Tom, 2026-11-29: ask what kind of trip people want, not only which sport.
+  style: ['The drive itself', 'Peace and quiet', 'Exploring off the beaten path', 'Villages and local life', 'Cities and culture', 'Nature and wildlife', 'Stargazing', 'Good food and wine', 'Photography', 'Being active'],
+  activities: ['Hiking', 'Mountain biking', 'Climbing and via ferrata', 'Canyoning', 'Kayaking', 'Surfing', 'Swimming and snorkelling', 'Fishing'],
+  // General landscapes, not place names (Tom, 2026-11-29).
+  landscapes: ['Mountains', 'Forests and green valleys', 'Desert and outback', 'Coast and sea', 'Rivers and gorges', 'Surprise me'],
+  people: ['1 person', '2 people', '3 people', '4 people', '5 people'], // the car seats five
+  dreamHint: 'Places you’d love to see, things you want to do, how you like to travel and camp, your must-haves. Bringing kids or a dog? Tell us here too.',
+  success: 'Got it.',
+  successSub: 'We’ll be in touch soon.',
 };
 
 /* ── 404 ── */

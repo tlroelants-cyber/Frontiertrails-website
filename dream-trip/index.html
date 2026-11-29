@@ -9,7 +9,7 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <title>Plan Your Dream Trip in Spain | Frontier Trails</title>
-  <meta name="description" content="Tell us what you're after and we'll come back with a personal trip idea for Spain, put together by hand.">
+  <meta name="description" content="Tell us what you're after, and we'll build your dream trip in Spain, by hand.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#000000">
   <link rel="canonical" href="https://www.frontiertrails.es/dream-trip/">
@@ -17,7 +17,7 @@
   <meta property="og:type"        content="website">
   <meta property="og:site_name"   content="Frontier Trails">
   <meta property="og:title"       content="Plan Your Dream Trip in Spain | Frontier Trails">
-  <meta property="og:description" content="Tell us what you're after and we'll come back with a personal trip idea for Spain, put together by hand.">
+  <meta property="og:description" content="Tell us what you're after, and we'll build your dream trip in Spain, by hand.">
   <meta property="og:url"         content="https://www.frontiertrails.es/dream-trip/">
   <meta property="og:image"       content="https://www.frontiertrails.es/og-image.jpg">
   <meta property="og:locale"      content="en_GB">
@@ -90,44 +90,54 @@
     <header class="page-head">
       <span class="eyebrow">Dream trip</span>
       <h1 class="page-title">Your dream trip</h1>
-      <p class="lede">Tell us what you're after, and we'll come back with a trip idea, put together by hand.</p>
+      <p class="lede">Tell us what you're after, and we'll build your dream trip, by hand.</p>
     </header>
     <section class="dream-form">
       <form class="ft-form" id="dream-form" action="https://formspree.io/f/mqeyjwdv" method="POST" data-ajax>
 
-          <fieldset class="checks"><legend class="field-label">What moves you?</legend>
+          <fieldset class="checks"><legend class="field-label">What makes a great trip for you?</legend>
+            <label class="check"><input type="checkbox" name="trip_style" value="The drive itself"><span>The drive itself</span></label>
+            <label class="check"><input type="checkbox" name="trip_style" value="Peace and quiet"><span>Peace and quiet</span></label>
+            <label class="check"><input type="checkbox" name="trip_style" value="Exploring off the beaten path"><span>Exploring off the beaten path</span></label>
+            <label class="check"><input type="checkbox" name="trip_style" value="Villages and local life"><span>Villages and local life</span></label>
+            <label class="check"><input type="checkbox" name="trip_style" value="Cities and culture"><span>Cities and culture</span></label>
+            <label class="check"><input type="checkbox" name="trip_style" value="Nature and wildlife"><span>Nature and wildlife</span></label>
+            <label class="check"><input type="checkbox" name="trip_style" value="Stargazing"><span>Stargazing</span></label>
+            <label class="check"><input type="checkbox" name="trip_style" value="Good food and wine"><span>Good food and wine</span></label>
+            <label class="check"><input type="checkbox" name="trip_style" value="Photography"><span>Photography</span></label>
+            <label class="check"><input type="checkbox" name="trip_style" value="Being active"><span>Being active</span></label>
+          </fieldset>
+          <fieldset class="checks"><legend class="field-label">Anything you’d like to do? <span class="field-optional">(optional)</span></legend>
             <label class="check"><input type="checkbox" name="activities" value="Hiking"><span>Hiking</span></label>
-            <label class="check"><input type="checkbox" name="activities" value="Via ferrata"><span>Via ferrata</span></label>
-            <label class="check"><input type="checkbox" name="activities" value="Climbing"><span>Climbing</span></label>
+            <label class="check"><input type="checkbox" name="activities" value="Mountain biking"><span>Mountain biking</span></label>
+            <label class="check"><input type="checkbox" name="activities" value="Climbing and via ferrata"><span>Climbing and via ferrata</span></label>
             <label class="check"><input type="checkbox" name="activities" value="Canyoning"><span>Canyoning</span></label>
             <label class="check"><input type="checkbox" name="activities" value="Kayaking"><span>Kayaking</span></label>
             <label class="check"><input type="checkbox" name="activities" value="Surfing"><span>Surfing</span></label>
-            <label class="check"><input type="checkbox" name="activities" value="Mountain biking"><span>Mountain biking</span></label>
-            <label class="check"><input type="checkbox" name="activities" value="Stargazing"><span>Stargazing</span></label>
-            <label class="check"><input type="checkbox" name="activities" value="Good food"><span>Good food</span></label>
+            <label class="check"><input type="checkbox" name="activities" value="Swimming and snorkelling"><span>Swimming and snorkelling</span></label>
+            <label class="check"><input type="checkbox" name="activities" value="Fishing"><span>Fishing</span></label>
           </fieldset>
-          <fieldset class="checks"><legend class="field-label">Which landscapes?</legend>
-            <label class="check"><input type="checkbox" name="landscapes" value="The Pyrenees"><span>The Pyrenees</span></label>
-            <label class="check"><input type="checkbox" name="landscapes" value="Bardenas Reales"><span>Bardenas Reales</span></label>
-            <label class="check"><input type="checkbox" name="landscapes" value="Los Monegros"><span>Los Monegros</span></label>
-            <label class="check"><input type="checkbox" name="landscapes" value="La Garrotxa"><span>La Garrotxa</span></label>
-            <label class="check"><input type="checkbox" name="landscapes" value="Sierra de Guara"><span>Sierra de Guara</span></label>
-            <label class="check"><input type="checkbox" name="landscapes" value="Cap de Creus"><span>Cap de Creus</span></label>
+          <fieldset class="checks"><legend class="field-label">What kind of landscape?</legend>
+            <label class="check"><input type="checkbox" name="landscapes" value="Mountains"><span>Mountains</span></label>
+            <label class="check"><input type="checkbox" name="landscapes" value="Forests and green valleys"><span>Forests and green valleys</span></label>
+            <label class="check"><input type="checkbox" name="landscapes" value="Desert and outback"><span>Desert and outback</span></label>
+            <label class="check"><input type="checkbox" name="landscapes" value="Coast and sea"><span>Coast and sea</span></label>
+            <label class="check"><input type="checkbox" name="landscapes" value="Rivers and gorges"><span>Rivers and gorges</span></label>
             <label class="check"><input type="checkbox" name="landscapes" value="Surprise me"><span>Surprise me</span></label>
           </fieldset>
           <div class="field-row">
           <label class="field"><span class="field-label">How long?</span>
             <select id="dream-days" name="days" class="waitlist-input"><option>A weekend</option><option>3–5 days</option><option>About a week</option><option>Two weeks or more</option></select>
           </label>
-          <label class="field"><span class="field-label">Who’s coming?</span>
-            <select id="dream-who" name="travelling_with" class="waitlist-input"><option>Just me</option><option>Two of us</option><option>A small group</option><option>Family</option></select>
+          <label class="field"><span class="field-label">How many of you?</span>
+            <select id="dream-people" name="people" class="waitlist-input"><option>1 person</option><option>2 people</option><option>3 people</option><option>4 people</option><option>5 people</option></select>
           </label>
           </div>
           <label class="field"><span class="field-label">When?</span>
             <input type="text" id="dream-when" name="when" class="waitlist-input" placeholder="A month, a season, or exact dates" />
           </label>
-          <label class="field"><span class="field-label">Anything else?</span>
-            <textarea id="dream-note" name="note" class="waitlist-input" rows="4" placeholder="A place you’ve always wanted to see, a level, a must-have"></textarea>
+          <label class="field"><span class="field-label">Your dream trip, in your own words</span>
+            <textarea id="dream-note" name="dream_trip" class="waitlist-input" rows="6" placeholder="Places you’d love to see, things you want to do, how you like to travel and camp, your must-haves. Bringing kids or a dog? Tell us here too."></textarea>
           </label>
           <label class="visually-hidden" for="dream-name">Your name</label>
           <input type="text" id="dream-name" name="name" class="waitlist-input" placeholder="Your name" autocomplete="name" required />
@@ -139,10 +149,9 @@
         </form>
         <div class="waitlist-success" role="status" aria-live="polite">
           <p class="waitlist-success-heading">Got it.</p>
-          <p class="waitlist-success-sub">Tom reads every request and gets back to you personally.</p>
+          <p class="waitlist-success-sub">We’ll be in touch soon.</p>
         </div>
         <p class="waitlist-error" aria-live="assertive">Something went wrong. Please try again, or email <a href="mailto:hello@frontiertrails.es">hello@frontiertrails.es</a>.</p>
-      <p class="form-note">Tom reads every request and gets back to you personally.</p>
     </section>
   </main>
 

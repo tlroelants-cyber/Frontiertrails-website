@@ -527,7 +527,6 @@ function landscapeHubPage(p, all) {
         <span class="eyebrow lp-eyebrow">${p.number} · The Frontier</span>
         <h1 class="page-title">${esc(h1Main)}${h1Sub ? `<span class="visually-hidden">:</span> <span class="lp-h1-sub">${esc(h1Sub)}</span>` : ''}</h1>
         <p class="prose-lead">${esc(p.hook)}</p>
-        <p><a class="btn" href="#apply">${esc(p.cta_primary)}</a></p>
       </div>
     </header>
     <figure class="lp-map">
@@ -558,7 +557,7 @@ function landscapeHubPage(p, all) {
     </section>
 
     <section class="lp-section" aria-labelledby="when">
-      <div class="lp-inner lp-narrow">
+      <div class="lp-inner">
         <h2 class="section-title" id="when">When to go</h2>
         <ol class="lp-months">${months}
         </ol>
@@ -568,8 +567,17 @@ function landscapeHubPage(p, all) {
       </div>
     </section>
 
+    <section class="apply-band dream-band" aria-labelledby="plan">
+      <div class="apply-inner">
+        <span class="eyebrow">Your dream trip</span>
+        <h2 class="apply-heading" id="plan">${esc(p.cta.heading)}</h2>
+        <p class="apply-sub">${esc(p.cta.sub)}</p>
+        <a class="btn" href="/dream-trip/">Plan your dream trip</a>
+      </div>
+    </section>
+
     <section class="lp-section" aria-labelledby="road">
-      <div class="lp-inner lp-narrow">
+      <div class="lp-inner">
         <h2 class="section-title" id="road">On the road</h2>
         <ul class="lp-road">${road}
         </ul>
@@ -577,7 +585,7 @@ function landscapeHubPage(p, all) {
     </section>
 
     <section class="lp-section" aria-labelledby="faq">
-      <div class="lp-inner lp-narrow">
+      <div class="lp-inner">
         <h2 class="section-title" id="faq">FAQ</h2>
         <div class="lp-faq">${faq}
         </div>
@@ -592,7 +600,6 @@ function landscapeHubPage(p, all) {
         <a class="text-link" href="/the-frontier/">Back to the map →</a>
       </div>
     </section>
-${applyBand('apply', { heading: esc(p.cta.heading), sub: esc(p.cta.sub), button: 'Sign up for your dream trip' })}
     <details class="lp-credits">
       <summary>Map credits</summary>
       <p>Relief map: elevation data from the <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Terrain Tiles</a> open dataset (Mapzen / Tilezen; SRTM, GMTED2010, ETOPO1 and others). The lit areas are approximate.</p>
@@ -1098,24 +1105,24 @@ function dreamPage() {
       ${form({
         id: 'dream-form', subject: 'Dream trip request — Frontier Trails',
         fields: `
-          <fieldset class="checks"><legend class="field-label">What moves you?</legend>${checks('activities', DREAM.activities)}
+          <fieldset class="checks"><legend class="field-label">What makes a great trip for you?</legend>${checks('trip_style', DREAM.style)}
           </fieldset>
-          <fieldset class="checks"><legend class="field-label">Which landscapes?</legend>${checks('landscapes', LANDSCAPES.map(l => l.place))}
-            <label class="check"><input type="checkbox" name="landscapes" value="Surprise me"><span>Surprise me</span></label>
+          <fieldset class="checks"><legend class="field-label">Anything you’d like to do? <span class="field-optional">(optional)</span></legend>${checks('activities', DREAM.activities)}
           </fieldset>
-          <div class="field-row">${select('dream-days', 'days', 'How long?', ['A weekend', '3–5 days', 'About a week', 'Two weeks or more'])}${select('dream-who', 'travelling_with', 'Who’s coming?', ['Just me', 'Two of us', 'A small group', 'Family'])}
+          <fieldset class="checks"><legend class="field-label">What kind of landscape?</legend>${checks('landscapes', DREAM.landscapes)}
+          </fieldset>
+          <div class="field-row">${select('dream-days', 'days', 'How long?', ['A weekend', '3–5 days', 'About a week', 'Two weeks or more'])}${select('dream-people', 'people', 'How many of you?', DREAM.people)}
           </div>
           <label class="field"><span class="field-label">When?</span>
             <input type="text" id="dream-when" name="when" class="waitlist-input" placeholder="A month, a season, or exact dates" />
           </label>
-          <label class="field"><span class="field-label">Anything else?</span>
-            <textarea id="dream-note" name="note" class="waitlist-input" rows="4" placeholder="A place you’ve always wanted to see, a level, a must-have"></textarea>
+          <label class="field"><span class="field-label">Your dream trip, in your own words</span>
+            <textarea id="dream-note" name="dream_trip" class="waitlist-input" rows="6" placeholder="${esc(DREAM.dreamHint)}"></textarea>
           </label>
 ${input('dream-name', 'name', 'Your name', 'text', 'autocomplete="name" required ')}
 ${input('dream-email', 'email', 'Your email address', 'email', 'autocomplete="email" required ')}`,
-        button: 'Send my dream trip', success: 'Got it.', successSub: DREAM.after,
+        button: 'Send my dream trip', success: DREAM.success, successSub: DREAM.successSub,
       })}
-      <p class="form-note">${esc(DREAM.after)}</p>
     </section>
   </main>
 ${footer()}` + scripts();

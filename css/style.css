@@ -1109,6 +1109,20 @@ html.has-custom-cursor .waitlist-submit { cursor: none; }
   pointer-events: none;
 }
 
+/* Link to the Dream trip page under the waitlist (2026-11-29) */
+.cta-dream {
+  display: inline-block;
+  margin-top: 2rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  text-decoration: none;
+  text-shadow: var(--shadow-text);
+}
+.cta-dream:hover, .cta-dream:focus-visible { color: var(--text); }
+
 .waitlist-consent {
   margin-top: 0.5rem;
   font-family: var(--font-body);
